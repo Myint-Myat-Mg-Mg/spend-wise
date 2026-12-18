@@ -24,7 +24,7 @@
 
 ## Description
 
-Spend-Wise is my daily financing tracking system.
+Spend-Wise is my daily financial tracking system.
 
 [Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
 
